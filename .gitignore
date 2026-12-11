@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+*.log
+_out_agent/
+_out*/
+_box*.json
+data/
+*.json.bak
+.DS_Store
